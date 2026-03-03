@@ -1,0 +1,36 @@
+/* Inline repo action button (next to Watch/Fork/Star) */
+.mintlify-repo-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px;
+  height: 28px;
+  background: #0D9373;
+  color: #fff !important;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  line-height: 1;
+  transition: background 0.15s ease;
+  vertical-align: middle;
+}
+
+.mintlify-repo-action-btn:hover {
+  background: #0b7d63;
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
+.mintlify-repo-action-btn svg {
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.mintlify-repo-action-btn:hover svg {
+  opacity: 1;
+}
